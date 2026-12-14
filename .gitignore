@@ -1,0 +1,13 @@
+# Baules con contrasenas (no deben subirse al repositorio)
+baul*.json
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos de prueba y scripts internos
+_gen_dicc.py
+probar_*.py
+
+# Diccionarios grandes descargados aparte
+rockyou.txt
